@@ -6,4 +6,4 @@ app.get('/', (req, res) => {
     res.send('Vierkante opblaastandenpasta')
 })
 
-app.listen(3000)
+app.listen(3006)
